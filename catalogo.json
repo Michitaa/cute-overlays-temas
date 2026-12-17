@@ -3,38 +3,14 @@
   "temas": [
     {
       "id": "rosado",
-      "nombre": "Rosado",
-      "descripcion": "Lazos y perlas en los bordes, un corazón con alas arriba y la rueda de emotes decorada con blondas.",
+      "nombre": "Pink",
+      "descripcion": "Bows and pearls around the edges, a winged heart on top and an emote wheel decorated with lace.",
       "precio": "US$5",
       "version": "1",
       "producto": "fw7WHihyfELgQAqxo9deJg==",
       "comprar": "https://nicolldecoll.gumroad.com/l/gmrtqh",
       "archivo": "https://github.com/Michitaa/cute-overlays-temas/releases/download/rosado-v1/rosado-v1.cutetema",
       "portada": "https://raw.githubusercontent.com/Michitaa/cute-overlays-temas/main/portadas/rosado.jpg",
-      "activaciones": 3
-    },
-    {
-      "id": "gotic",
-      "nombre": "Gotic",
-      "descripcion": "Moños negros, perlas oscuras, un corazón con alas y la rueda de emotes con encaje negro.",
-      "precio": "US$5",
-      "version": "1",
-      "producto": "iQeiaoTMaV89h81KpMb75g==",
-      "comprar": "https://nicolldecoll.gumroad.com/l/gdmnz",
-      "archivo": "https://github.com/Michitaa/cute-overlays-temas/releases/download/gotic-v1/gotic-v1.cutetema",
-      "portada": "https://raw.githubusercontent.com/Michitaa/cute-overlays-temas/main/portadas/gotic.jpg",
-      "activaciones": 3
-    },
-    {
-      "id": "celeste",
-      "nombre": "Celeste",
-      "descripcion": "Lazos y perlas celestes, corazón con alas y la rueda con blondas en azul cielo.",
-      "precio": "US$5",
-      "version": "1",
-      "producto": "H_4Zz4gjecqJtzOm-ccf-A==",
-      "comprar": "https://nicolldecoll.gumroad.com/l/tdeccj",
-      "archivo": "https://github.com/Michitaa/cute-overlays-temas/releases/download/celeste-v1/celeste-v1.cutetema",
-      "portada": "https://raw.githubusercontent.com/Michitaa/cute-overlays-temas/main/portadas/celeste.jpg",
       "activaciones": 3
     }
   ]
