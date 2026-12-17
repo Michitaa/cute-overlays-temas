@@ -1,7 +1,7 @@
-# Cute Overlays: temas
+# Pawlette: themes
 
-Catálogo de temas de pago para la app Cute Overlays.
+Theme catalog for the Pawlette app.
 
-- `catalogo.json`: la lista de temas que muestra la tienda de la app.
-- `portadas/`: las imágenes de cada tema.
-- Los archivos `.cutetema` firmados se publican en Releases (uno por tema y versión).
+- `catalogo.json`: the list of themes the app's Shop shows.
+- `portadas/`: the cover image of each theme.
+- The signed `.cutetema` files are published in Releases (one per theme and version).
