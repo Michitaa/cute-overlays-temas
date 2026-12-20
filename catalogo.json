@@ -3,13 +3,13 @@
   "temas": [
     {
       "id": "rosado",
-      "nombre": "Pink",
-      "descripcion": "Bows and pearls around the edges, a winged heart on top and an emote wheel decorated with lace.",
+      "nombre": "Bunny Pink",
+      "descripcion": "A ruffle and pearl frame, bows in the corners, a winking bunny and an emote wheel with bunny ears and a bow. Heart cursor with a trail of tiny stars and hearts.",
       "precio": "US$5",
-      "version": "1",
+      "version": "2",
       "producto": "fw7WHihyfELgQAqxo9deJg==",
-      "comprar": "https://nicolldecoll.gumroad.com/l/gmrtqh",
-      "archivo": "https://github.com/Michitaa/cute-overlays-temas/releases/download/rosado-v1/rosado-v1.cutetema",
+      "comprar": "https://michita.gumroad.com/l/gmrtqh",
+      "archivo": "https://raw.githubusercontent.com/Michitaa/cute-overlays-temas/main/temas/rosado-v2.cutetema",
       "portada": "https://raw.githubusercontent.com/Michitaa/cute-overlays-temas/main/portadas/rosado.jpg",
       "activaciones": 3
     }
