@@ -12,6 +12,30 @@
       "archivo": "https://raw.githubusercontent.com/Michitaa/cute-overlays-temas/main/temas/rosado-v2.cutetema",
       "portada": "https://raw.githubusercontent.com/Michitaa/cute-overlays-temas/main/portadas/rosado.jpg",
       "activaciones": 3
+    },
+    {
+      "id": "vampiro",
+      "nombre": "Vampire",
+      "descripcion": "Black lace, cobwebs in the corners, a heart with flapping bat wings, swaying crystals and a gothic emote wheel.",
+      "precio": "US$5",
+      "version": "1",
+      "producto": "mQ7C7Oomcy6NpOr1CTE3Hw==",
+      "comprar": "https://michitaa.gumroad.com/l/twwkuj",
+      "archivo": "https://raw.githubusercontent.com/Michitaa/cute-overlays-temas/main/temas/vampiro-v1.cutetema",
+      "portada": "https://raw.githubusercontent.com/Michitaa/cute-overlays-temas/main/portadas/vampiro.jpg",
+      "activaciones": 3
+    },
+    {
+      "id": "frutiger",
+      "nombre": "Frutiger Aero",
+      "descripcion": "A glass and chrome Frutiger Aero player frame with a fishbowl where a little fish and a planet float. The blue panel shows the song that is playing and the time, and the frame buttons pause and skip your music. Bubbles when you move and click, glass cursors and a player ring around the emote wheel.",
+      "precio": "US$4",
+      "version": "1",
+      "producto": "dnfj1O_1b5-iyhKD93Dh_w==",
+      "comprar": "https://michitaa.gumroad.com/l/cqszl",
+      "archivo": "https://raw.githubusercontent.com/Michitaa/cute-overlays-temas/main/temas/frutiger-v1.cutetema",
+      "portada": "https://raw.githubusercontent.com/Michitaa/cute-overlays-temas/main/portadas/frutiger.jpg",
+      "activaciones": 3
     }
   ]
 }
