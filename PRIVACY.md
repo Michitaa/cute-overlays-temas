@@ -1,6 +1,6 @@
 # Pawlette privacy policy
 
-Last updated: December 17, 2026
+Last updated: December 29, 2026
 
 Pawlette is a Windows app that draws decorations on your screen while you play. This policy explains what data it uses.
 
@@ -17,8 +17,11 @@ The app only connects to the internet in the Shop.
 ## Data saved on your computer
 The app saves your settings, the themes you bought and their license codes in your user folder (%LOCALAPPDATA%\Cute Overlays). This data doesn't leave your computer, except the code when it's checked with Gumroad. If you uninstall the app, you can delete that folder.
 
+## Emote music
+If you add songs to your emotes, the app copies the files you choose to that same folder so it can play them. Songs are never uploaded or shared.
+
 ## Minors
 The app doesn't collect personal data from anyone, minors included. Purchases on Gumroad must be made by adults or with an adult's permission.
 
 ## Contact
-If you have questions, write to us from the Pawlette page on Gumroad (michitaa.gumroad.com).
+If you have questions, write to michitagamer@hotmail.com or from the Pawlette page on Gumroad (michitaa.gumroad.com).
